@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customize Template"
+  short_description: "Build polished template pages from PSDs and visual designs."
+  default_prompt: "Use $customize-template to implement this supplied page design in the existing website template."
